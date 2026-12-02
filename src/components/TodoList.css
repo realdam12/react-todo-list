@@ -1,0 +1,28 @@
+.TodoList{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.TodoList > input{
+    border: none;
+    border-bottom: 1px solid #dcdcdc;
+    padding: 15px 0;
+}
+
+.TodoList > input:focus{
+    outline: none;
+    border-bottom: 1px solid #38608f;
+}
+
+.todos-wrapper{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.isDone .content,
+.isDone{
+    text-decoration: line-through;
+    color: gray;
+}
